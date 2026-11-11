@@ -1,0 +1,840 @@
+{
+  "settings": {
+    "logo": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/public/uploads/c7f90746-f26e-46b9-89da-151d48811406.jpg",
+    "about": "YUSRA KARAS شۆڕوم لە ساڵی 2024ەوە لە هەولێر دەستی پێکردووە. من باوەڕم بە دیزاینێکی ساکار هەیە کە ژیان ئاسانتر دەکات: شوێنێک کە ڕووناکی سروشتی تێدا بڵاو بێتەوە، ماددەی ڕەسەن هەست پێبکرێت و هەموو وردەکارییەک بە مەبەست هەڵبژێردرابێت. تیمەکەمان لە نەخشەسازی، دیزاینی ناوەوە و جێبەجێکردن پێکدێت — بۆیە لە یەکەم گفتوگۆوە تا دوایین ڕەنگ، لەگەڵتداین.",
+    "email": "yusra00516724@gmail.com",
+    "stats": [
+      {
+        "label": "دیزاینی تەواوکراو",
+        "value": "24+",
+        "labelAr": "تصاميم مكتملة",
+        "labelEn": "Completed designs"
+      },
+      {
+        "label": "ساڵ ئەزموون",
+        "value": "8",
+        "labelAr": "سنوات الخبرة",
+        "labelEn": "Years of experience"
+      },
+      {
+        "label": "لقی سەرەکی",
+        "value": "1",
+        "labelAr": "الفروع الرئيسية",
+        "labelEn": "Main branch"
+      },
+      {
+        "label": "کڕیاری دڵخۆش",
+        "value": "120+",
+        "labelAr": "عملاء سعداء",
+        "labelEn": "Happy customers"
+      }
+    ],
+    "phones": [
+      "+964 7801150193"
+    ],
+    "tiktok": "https://www.tiktok.com/@arch.yusra?_r=1&_t=ZS-9BJVXjHca5x",
+    "content": {
+      "steps": [
+        {
+          "text": "گوێدەگرین بۆ پێداویستییەکانت و شوێنەکە دەبینین.",
+          "title": "ڕاوێژکاری"
+        },
+        {
+          "text": "نەخشە، ڕەنگ و کۆنسێپتێکی تەواو ئامادە دەکەین.",
+          "title": "دیزاین"
+        },
+        {
+          "text": "لەگەڵ تیمەکانی پسپۆڕ بە وردی جێبەجێی دەکەین.",
+          "title": "جێبەجێکردن"
+        },
+        {
+          "text": "هەموو وردەکارییەک پشکنین دەکەین تا ئەنجامەکە تەواو بێت.",
+          "title": "پێداچوونەوە"
+        }
+      ],
+      "values": [
+        {
+          "text": "لە هەڵبژاردنی ماددەوە بۆ شوێنی چراکان، هەر وردەکارییەک بە مەبەست هەڵدەبژێردرێت.",
+          "title": "وردەکاری لە هەموو شتێک"
+        },
+        {
+          "text": "ڕووناکی سروشتی، ڕەنگی سەوز و ماددەی ڕەسەن بناغەی هەر دیزاینێکمانن.",
+          "title": "دیزاینی سروشتی"
+        },
+        {
+          "text": "لە نەخشەسازییەوە تا جێبەجێکردن، هەموو قۆناغەکان بە وردی چاودێری دەکەین.",
+          "title": "جێبەجێکردنی وردبین"
+        }
+      ],
+      "ctaText": "لە یەکەم ڕاوێژکارییەوە تا دوایین وردەکاری، تیمەکەمان لەگەڵتدایە. پەیوەندیمان پێوە بکە و ئەمڕۆ دەست پێبکە.",
+      "marquee": [
+        "دیزاینی ناوەوە",
+        "هۆڵی دانیشتن",
+        "چێشتخانەی مۆدێرن",
+        "ڤێلا و کۆشک",
+        "ئۆفیسی کار",
+        "ڕاوێژکاری دیزاین",
+        "فرنیچەری تایبەت"
+      ],
+      "aboutTag": "دیزاینی سروشتی و مۆدێرن",
+      "ctaTitle": "خەون بە شوێنێکی تایبەت بە خۆت بگۆڕە.",
+      "aboutLink": "چیرۆکی ئێمە",
+      "ctaButton": "ڕاوێژکاری بەخۆڕایی",
+      "headerCta": "پەیوەندی",
+      "storyText": "ئێمە بە ڕوانگەیەکی ساکار و مۆدێرن کار دەکەین: کەمکردنەوەی ئەوەی پێویست نییە و بەهێزکردنی ئەوەی کە ماوە. ئەنجامەکە شوێنێکی ئارام، بەکارهێنەرپسۆڕ و بەردەوامە.",
+      "aboutTitle": "دیزاین لەلای ئێمە واتای",
+      "ctaEyebrow": "با پڕۆژەکەت دەست پێبکەین",
+      "footerNote": "هەموو مافەکان پارێزراون.",
+      "storyTitle": "شوێنەکان دەگۆڕین بۆ شوێنی ژیان.",
+      "heroEyebrow": "دیزاینی ناوەوە",
+      "processText": "چوار قۆناغی ڕوون، لە یەکەم گفتوگۆوە بۆ دوایین وردەکاری.",
+      "valuesTitle": "سێ بنەمای کارەکەمان",
+      "aboutCtaText": "پەیوەندیمان پێوە بکە و یەکەم ڕاوێژکاری بەخۆڕایی وەربگرە.",
+      "aboutEyebrow": "دەربارەی YUSRA",
+      "branchesLink": "زانیاری پەیوەندی",
+      "branchesText": "لە نزیکترین لق سەردانمان بکە و بە چاوی خۆت دیزاینەکان ببینە.",
+      "featuredLink": "هەموو دیزاینەکان",
+      "featuredText": "هەر پڕۆژەیەک چیرۆکێکی خۆی هەیە — لە ڕووناکی و ڕەنگەوە بۆ هەستێکی ئارام لە ناو شوێنەکە.",
+      "processTitle": "چۆن کار دەکەین",
+      "storyEyebrow": "چیرۆکی ئێمە",
+      "translations": {
+        "ar": {
+          "steps": [
+            {
+              "text": "نستمع إلى احتياجاتك ونشاهد المكان.",
+              "title": "الاستشارات"
+            },
+            {
+              "text": "نجهّز مخططًا وألوانًا وفكرة متكاملة.",
+              "title": "التصميم"
+            },
+            {
+              "text": "ننفّذه بدقة مع فرق الخبراء.",
+              "title": "التنفيذ"
+            },
+            {
+              "text": "نحن نتحقق من كل التفاصيل حتى تكون النتيجة مثالية.",
+              "title": "مراجعة"
+            }
+          ],
+          "values": [
+            {
+              "text": "بدءًا من اختيار المواد وحتى وضع المصابيح، يتم اختيار كل التفاصيل بعناية.",
+              "title": "الاهتمام بكل التفاصيل"
+            },
+            {
+              "text": "الضوء الطبيعي والألوان الخضراء والمواد الأنيقة هي أساس كل تصميم من تصميماتنا.",
+              "title": "التصميم الطبيعي"
+            },
+            {
+              "text": "من التصميم إلى التنفيذ، نقوم بمراقبة جميع المراحل بعناية.",
+              "title": "التنفيذ المجهري"
+            }
+          ],
+          "ctaText": "من الاستشارة الأولى إلى آخر التفاصيل، فريقنا معك. اتصل بنا وابدأ اليوم.",
+          "marquee": [
+            "التصميم الداخلي",
+            "الصالة",
+            "المطبخ الحديث",
+            "فلل وقصور",
+            "مكتب العمل",
+            "مستشار التصميم",
+            "أثاث خاص"
+          ],
+          "aboutTag": "تصميم طبيعي وحديث",
+          "ctaTitle": "حوّل حلمك إلى مكان خاص بك.",
+          "aboutLink": "قصتنا",
+          "ctaButton": "استشارة مجانية",
+          "headerCta": "اتصل",
+          "storyText": "نحن نعمل بأسلوب بسيط وحديث: تقليل ما لا نحتاج إليه وتعزيز ما تبقى. والنتيجة هي مساحة مريحة وسهلة الاستخدام ومستدامة.",
+          "aboutTitle": "التصميم يعني لنا",
+          "ctaEyebrow": "لنبدأ مشروعك",
+          "footerNote": "جميع الحقوق محفوظة.",
+          "storyTitle": "نحول الأماكن إلى مساحات للمعيشة.",
+          "heroEyebrow": "التصميم الداخلي",
+          "processText": "أربع مراحل واضحة، من المحادثة الأولى إلى آخر التفاصيل.",
+          "valuesTitle": "ثلاثة مبادئ لعملنا",
+          "aboutCtaText": "تواصل معنا واحصل على استشارتك المجانية الأولى.",
+          "aboutEyebrow": "حول يسرا",
+          "branchesLink": "معلومات الاتصال",
+          "branchesText": "زُرنا في أقرب فرع وشاهد التصاميم بنفسك.",
+          "featuredLink": "جميع التصاميم",
+          "featuredText": "كل مشروع له قصته الخاصة - بدءًا من الضوء والألوان وحتى الشعور بالدفء داخل المساحة.",
+          "processTitle": "كيف نعمل",
+          "storyEyebrow": "قصتنا",
+          "aboutCtaTitle": "من الفكرة الأولية، نحن معك.",
+          "branchesTitle": "فروعنا",
+          "featuredTitle": "تصاميم خاصة",
+          "footerCtaText": "تحدث إلى فريقنا واحصل على استشارة أولى مجانية.",
+          "heroFloatText": "من الفكرة الأولية حتى التنفيذ",
+          "valuesEyebrow": "قيم",
+          "aboutCtaButton": "ابدأ",
+          "aboutPageTitle": "التصميم عن قصد، لا مصادفة.",
+          "categoriesLink": "شاهد المعرض",
+          "experienceText": "نقوم كل عام بإنجاز العديد من المشاريع المختلفة في أربيل والسليمانية ودهوك - من غرفة صغيرة إلى فيلا كبيرة.",
+          "footerCtaTitle": "هل لديك مشروع؟",
+          "heroFloatTitle": "تصميم خاص",
+          "heroPrimaryCta": "شاهد التصاميم",
+          "processEyebrow": "عملية",
+          "aboutCtaEyebrow": "دعنا نكتب قصتك",
+          "branchesEyebrow": "قم بزيارتنا",
+          "categoriesTitle": "تصفّح حسب نوع المساحة",
+          "contactMapTitle": "زيارة الفرع الرئيسي",
+          "experienceTitle": "الأرقام تحكي قصتنا.",
+          "featuredEyebrow": "أعمال مختارة",
+          "footerCtaButton": "ابدأ",
+          "aboutTitleAccent": "التفاصيل والضوء والسلام",
+          "contactFormTitle": "أرسل لنا رسالة",
+          "contactPageTitle": "دعونا نتحدث.",
+          "designsPageTitle": "جميع التصاميم",
+          "heroSecondaryCta": "استشارة مجانية",
+          "categoriesEyebrow": "الفئات",
+          "contactMapEyebrow": "عنوان",
+          "experienceEyebrow": "تجربتنا",
+          "designsPageEyebrow": "معرض الأعمال",
+          "contactBranchesText": "قم بزيارة أقرب فرع لك – استشارة مجانية.",
+          "contactFormSubtitle": "نرد عليك خلال 24 ساعة عمل.",
+          "contactPageSubtitle": "هل لديك أسئلة حول مشروعك؟ اتصل بنا – فريقنا جاهز للمساعدة.",
+          "designsPageSubtitle": "نرى قصة مختلفة في كل مشروع. ابحث حسب الفئة أو اكتب اسمًا للعثور على تصميمك.",
+          "contactBranchesTitle": "أين نحن",
+          "contactBranchesEyebrow": "الفروع"
+        },
+        "en": {
+          "steps": [
+            {
+              "text": "We listen to your needs and see the space.",
+              "title": "Consultation"
+            },
+            {
+              "text": "We prepare a layout, colors and a complete concept.",
+              "title": "Design"
+            },
+            {
+              "text": "We implement it precisely with expert teams.",
+              "title": "Execution"
+            },
+            {
+              "text": "We check every detail so the result is perfect.",
+              "title": "Review"
+            }
+          ],
+          "values": [
+            {
+              "text": "From the choice of material to the placement of the lamps, each detail is chosen with intention.",
+              "title": "Attention to every detail"
+            },
+            {
+              "text": "Natural light, green colors and elegant materials are the foundation of each of our designs.",
+              "title": "Natural design"
+            },
+            {
+              "text": "From design to implementation, we carefully monitor all phases.",
+              "title": "Careful execution"
+            }
+          ],
+          "ctaText": "From the first consultation to the last detail, our team is with you. Contact us and get started today.",
+          "marquee": [
+            "Interior Design",
+            "Living Room",
+            "Modern Kitchen",
+            "Villas & Palaces",
+            "Office",
+            "Design Consultancy",
+            "Custom Furniture"
+          ],
+          "aboutTag": "Natural and modern design",
+          "ctaTitle": "Turn your dream into a place of your own.",
+          "aboutLink": "Our story",
+          "ctaButton": "Free consultation",
+          "headerCta": "Contact",
+          "storyText": "We work with a simple, modern approach: reducing what is not needed and strengthening what remains. The result is a comfortable, user-friendly and sustainable space.",
+          "aboutTitle": "To us, design means",
+          "ctaEyebrow": "Let’s get your project started",
+          "footerNote": "All rights reserved.",
+          "storyTitle": "We turn places into living spaces.",
+          "heroEyebrow": "Interior design",
+          "processText": "Four clear stages, from the first conversation to the last detail.",
+          "valuesTitle": "Three principles of our work",
+          "aboutCtaText": "Contact us and receive your first free consultation.",
+          "aboutEyebrow": "About YUSRA",
+          "branchesLink": "Contact information",
+          "branchesText": "Visit us at the nearest branch and see the designs for yourself.",
+          "featuredLink": "All designs",
+          "featuredText": "Each project has its own story — from the light and color to the cozy feeling inside the space.",
+          "processTitle": "How we work",
+          "storyEyebrow": "Our story",
+          "aboutCtaTitle": "With you from the very first idea.",
+          "branchesTitle": "Our branches",
+          "featuredTitle": "Featured designs",
+          "footerCtaText": "Talk to our team and receive a free first consultation.",
+          "heroFloatText": "From the first idea to completion",
+          "valuesEyebrow": "Values",
+          "aboutCtaButton": "Get started",
+          "aboutPageTitle": "Design with intention, not by accident.",
+          "categoriesLink": "View the gallery",
+          "experienceText": "Every year we complete many different projects in Erbil, Sulaymaniyah and Duhok — from a small room to a large villa.",
+          "footerCtaTitle": "Do you have a project?",
+          "heroFloatTitle": "Bespoke design",
+          "heroPrimaryCta": "View the designs",
+          "processEyebrow": "Process",
+          "aboutCtaEyebrow": "Let’s write your story",
+          "branchesEyebrow": "Visit us",
+          "categoriesTitle": "Browse by type of space",
+          "contactMapTitle": "Visit the main branch",
+          "experienceTitle": "Numbers tell our story.",
+          "featuredEyebrow": "Selected work",
+          "footerCtaButton": "Get started",
+          "aboutTitleAccent": "detail, light and serenity",
+          "contactFormTitle": "Send us a message",
+          "contactPageTitle": "Let's talk.",
+          "designsPageTitle": "All designs",
+          "heroSecondaryCta": "Free consultation",
+          "categoriesEyebrow": "Categories",
+          "contactMapEyebrow": "Address",
+          "experienceEyebrow": "Our experience",
+          "designsPageEyebrow": "Portfolio",
+          "contactBranchesText": "Visit your nearest branch for a free consultation.",
+          "contactFormSubtitle": "We will respond within 24 business hours.",
+          "contactPageSubtitle": "Have questions about your project? Contact us — our team is ready to help.",
+          "designsPageSubtitle": "We see a different story in each project. Search by category or type in a name to find your design.",
+          "contactBranchesTitle": "Where we are",
+          "contactBranchesEyebrow": "Branches"
+        }
+      },
+      "aboutCtaTitle": "لە فکری سەرەتاییەوە، لەگەڵتداین.",
+      "branchesTitle": "لقەکانی ئێمە",
+      "featuredTitle": "دیزاینە تایبەتەکان",
+      "footerCtaText": "لەگەڵ تیمەکەمان قسە بکە و یەکەم ڕاوێژکاری بەخۆڕایی وەربگرە.",
+      "heroFloatText": "لە فکری سەرەتایی بۆ جێبەجێکردن",
+      "valuesEyebrow": "بەهاکان",
+      "aboutCtaButton": "دەستپێبکە",
+      "aboutPageTitle": "دیزاین بە مەبەست، نەک بە ڕێکەوت.",
+      "categoriesLink": "بینینی گەلەری",
+      "experienceText": "ساڵانە چەندین پڕۆژەی جیاواز لە هەولێر، سلێمانی و دهۆک تەواو دەکەین — لە ژوورێکی بچووکەوە بۆ ڤێلایەکی گەورە.",
+      "footerCtaTitle": "پڕۆژەیەکت هەیە؟",
+      "heroFloatTitle": "دیزاینی تایبەت",
+      "heroPrimaryCta": "بینینی دیزاینەکان",
+      "processEyebrow": "پرۆسە",
+      "aboutCtaEyebrow": "با چیرۆکەکەت بنووسین",
+      "branchesEyebrow": "سەردانمان بکە",
+      "categoriesTitle": "بەپێی جۆری شوێن بگەڕێ",
+      "contactMapTitle": "سەردانی لقی سەرەکی بکە",
+      "experienceTitle": "ژمارەکان چیرۆکی ئێمە دەگێڕنەوە.",
+      "featuredEyebrow": "پۆرتفۆلیۆی هەڵبژێردراو",
+      "footerCtaButton": "دەستپێبکە",
+      "aboutTitleAccent": "وردەکاری، ڕووناکی و ئارامی",
+      "contactFormTitle": "نامەیەکمان بۆ بنێرە",
+      "contactPageTitle": "با قسە بکەین.",
+      "designsPageTitle": "هەموو دیزاینەکان",
+      "heroSecondaryCta": "ڕاوێژکاری بەخۆڕایی",
+      "categoriesEyebrow": "پۆلەکان",
+      "contactMapEyebrow": "ناونیشان",
+      "experienceEyebrow": "ئەزموونی ئێمە",
+      "designsPageEyebrow": "پۆرتفۆلیۆ",
+      "contactBranchesText": "سەردانی نزیکترین لق بکە — بە خۆڕایی ڕاوێژکاریت پێدەدرێت.",
+      "contactFormSubtitle": "لە ماوەی ٢٤ کاتژمێری کارکردندا وەڵامت دەدەینەوە.",
+      "contactPageSubtitle": "دەربارەی پڕۆژەکەت پرسیارت هەیە؟ پەیوەندیمان پێوە بکە — تیمەکەمان ئامادەیە یارمەتیت بدات.",
+      "designsPageSubtitle": "لە هەر پڕۆژەیەکدا چیرۆکێکی جیاواز دەبینین. بەپێی پۆل بگەڕێ یان ناوێک بنووسە بۆ دۆزینەوەی دیزاینەکەت.",
+      "contactBranchesTitle": "لە کوێ بین",
+      "contactBranchesEyebrow": "لقەکان"
+    },
+    "tagline": "دیزاینی ناوەوە بە هەستی مۆدێرن — وردەکاری، ڕووناکی و ئارامی.",
+    "branches": [
+      {
+        "id": "br-erbil",
+        "name": "هەولێر",
+        "hours": "شەممە – پێنجشەممە · ٩:٠٠ بەیانی – ٨:٠٠ ئێوارە",
+        "phone": "+964 7801150193",
+        "mapUrl": "https://maps.app.goo.gl/TnPhD8KWSZhbQEe79",
+        "nameAr": "أربيل",
+        "nameEn": "Erbil",
+        "address": "شەقامی 60 مەتری، ته‌نیشت مرعی.",
+        "hoursAr": "السبت – الخميس · 9:00 صباحًا – 8:00 مساءً",
+        "hoursEn": "Saturday – Thursday · 9:00 AM – 8:00 PM",
+        "addressAr": "شارع 60 متر بجوار المرعى.",
+        "addressEn": "60 Meter Street, next to Marai."
+      }
+    ],
+    "facebook": "https://www.facebook.com/share/1aoXyUseLW/?mibextid=wwXIfr",
+    "whatsapp": "+964 7801150193",
+    "brandName": "YUSRA KARAS",
+    "heroTitle": "جێگاکانت دەکەینە",
+    "instagram": "https://www.instagram.com/architect_yusra?exln=ZGdzNDJwZjd4NDA5",
+    "brandLatin": "SHOWROOM",
+    "heroImages": [
+      "/uploads/kitchen-02.jpg",
+      "/uploads/detail-02.jpg",
+      "/uploads/living-02.jpg"
+    ],
+    "heroSubtitle": "لە گه‌ل YUSRA، دیزاینی ناوەوە بە مینیمالیزم، ڕووناکیی سروشتی و وردەکاری دروست دەکەین — بۆ ماڵ، ئۆفیس و ڤێلا.",
+    "translations": {
+      "ar": {
+        "about": "بدأ معرض يسرا كاراس في عام 2024 في أربيل. أنا أؤمن بالتصميم البسيط الذي يجعل الحياة أسهل: مكان ينتشر فيه الضوء الطبيعي، والمواد الأنيقة ملحوظة ويتم اختيار كل التفاصيل عن قصد. يشمل فريقنا التخطيط والتصميم الداخلي والتنفيذ - لذلك من المحادثة الأولى إلى اللون الأخير، نحن معك.",
+        "tagline": "تصميم داخلي بإحساس عصري - تفاصيل وإضاءة وهدوء.",
+        "heroTitle": "نحوّل أماكنك إلى",
+        "heroSubtitle": "مع يسرا، نبتكر تصميمًا داخليًا بسيطًا وإضاءة طبيعية وتفاصيل دقيقة - للمنازل والمكاتب والفيلات.",
+        "workingHours": "السبت – الخميس · 9:00 صباحًا – 8:00 مساءً",
+        "heroTitleAccent": "قصة حديثة"
+      },
+      "en": {
+        "about": "YUSRA KARAS Showroom began in Erbil in 2024. I believe in simple design that makes everyday life easier: spaces filled with natural light, authentic materials and thoughtfully chosen details. Our team brings together space planning, interior design and execution — so we are with you from the first conversation to the finishing touches.",
+        "tagline": "Interior design with modern sensibility — detail, light and serenity.",
+        "heroTitle": "We turn your spaces into",
+        "heroSubtitle": "At YUSRA, we create simple interiors with natural light and thoughtful details — for homes, offices and villas.",
+        "workingHours": "Saturday – Thursday · 9:00 AM – 8:00 PM",
+        "heroTitleAccent": "a modern story"
+      }
+    },
+    "workingHours": "شەممە – پێنجشەممە · ٩:٠٠ بەیانی – ٨:٠٠ ئێوارە",
+    "establishedYear": "",
+    "heroTitleAccent": "چیرۆکێکی مۆدێرن"
+  },
+  "categories": [
+    {
+      "id": "cat-living",
+      "name": "هۆڵی دانیشتن",
+      "order": 1,
+      "nameAr": "صالة المعيشة",
+      "nameEn": "Living Room"
+    },
+    {
+      "id": "cat-kitchen",
+      "name": "چێشتخانە",
+      "order": 2,
+      "nameAr": "المطبخ",
+      "nameEn": "Kitchen"
+    },
+    {
+      "id": "cat-bedroom",
+      "name": "ژووری نووستن",
+      "order": 3,
+      "nameAr": "غرفة النوم",
+      "nameEn": "Bedroom"
+    },
+    {
+      "id": "cat-office",
+      "name": "ئۆفیس",
+      "order": 4,
+      "nameAr": "المكتب",
+      "nameEn": "Office"
+    },
+    {
+      "id": "cat-villa",
+      "name": "ڤێلا و کۆشک",
+      "order": 5,
+      "nameAr": "فلل وقصور",
+      "nameEn": "Villas & Palaces"
+    },
+    {
+      "id": "cat-special",
+      "name": "پڕۆژەی تایبەت",
+      "order": 6,
+      "nameAr": "مشروع خاص",
+      "nameEn": "Special Project"
+    }
+  ],
+  "designs": [
+    {
+      "id": "d-noer",
+      "area": "٦٥ م²",
+      "slug": "holli-noer",
+      "year": "2025",
+      "cover": "/uploads/living-02.jpg",
+      "title": "هۆڵی دانیشتنی نۆر",
+      "client": "خێزانی ئازاد",
+      "images": [
+        {
+          "id": "img-noer-1",
+          "url": "/uploads/living-02.jpg",
+          "caption": "دیمەنی گشتی هۆڵ",
+          "captionEn": "Living room overview"
+        },
+        {
+          "id": "img-noer-2",
+          "url": "/uploads/living-04.jpg",
+          "caption": "کونجی دانیشتن",
+          "captionEn": "Seating corner"
+        },
+        {
+          "id": "img-noer-3",
+          "url": "/uploads/living-05.jpg",
+          "caption": "ڕووناکی سروشتی",
+          "captionEn": "Natural light"
+        },
+        {
+          "id": "img-noer-4",
+          "url": "/uploads/kitchen-04.jpg",
+          "caption": "پەیوەندی لەگەڵ شوێنی دانیشتن",
+          "captionEn": "Connection to the seating area"
+        }
+      ],
+      "status": "published",
+      "summary": "هۆڵێکی ڕووناک بە ڕەنگی سروشتی و فرنیچەری ئارام، بۆ ژیانێکی هێمن لە دڵی هەولێر.",
+      "titleAr": "صالة نور",
+      "titleEn": "Nour Living Room",
+      "clientEn": "Azad family",
+      "featured": true,
+      "location": "هەولێر — عەنکاوە",
+      "services": [
+        "دیزاینی ناوەوە",
+        "ڕووناکی",
+        "فرنیچەر",
+        "ڕووکار"
+      ],
+      "createdAt": "2025-10-12T09:00:00.000Z",
+      "summaryAr": "صالة مضيئة بألوان طبيعية وأثاث هادئ، لحياة هادئة في قلب أربيل.",
+      "summaryEn": "A bright living room with natural colors and calm furniture, for a peaceful life in the heart of Erbil.",
+      "updatedAt": "2025-10-12T09:00:00.000Z",
+      "categoryId": "cat-living",
+      "locationAr": "أربيل — عنكاوة",
+      "locationEn": "Erbil — Ainkawa",
+      "servicesAr": [
+        "تصميم داخلي",
+        "إضاءة",
+        "أثاث",
+        "تشطيبات"
+      ],
+      "servicesEn": [
+        "Interior design",
+        "Lighting",
+        "Furniture",
+        "Finishes"
+      ],
+      "description": "ئەم پڕۆژەیە بۆ خێزانێک دیزاین کرا کە حەزیان لە شوێنێکی کراوە و پڕ لە ڕووناکی دەکرد. دیوارەکانی سێدار و ڕەنگی سروشتی دار، پێکەوە هەستێکی گەرمیان بەخشیوە و فرنیچەری ساکار ڕێگەی بۆ خۆڕاگرتنی شوێنەکە کردووە.\n\nڕووناکی سروشتی لە پەنجەرەی گەورەوە دەچێتە ناوەوە و بە درێژایی ڕۆژ ڕەنگی دیوارەکان دەگۆڕێت. لە شەویشدا چراکانی خوارەوە و لامپایەکی سادە ڕووناکییەکی نەرم دروست دەکەن. هەموو کەلوپەلەکان بە شێوەیەک هەڵبژێردراون کە شوێنەکە بەتاڵ دەربکەوێت، بەڵام هەموو پێداویستییەکی ژیان تێدا بێت.",
+      "descriptionAr": "صُممت هذه الصالة لعائلة تحب المساحات المفتوحة والمليئة بالضوء. جدران السيدار ولون الخشب الطبيعي منحا معًا إحساسًا بالدفء، والأثاث البسيط جعل المساحة مريحة وواسعة.\n\nيدخل الضوء الطبيعي من نافذة كبيرة ويغيّر ألوان الجدران على مدار اليوم. وفي المساء تُضيء الأضواء السفلية ومصباح بسيط إضاءة ناعمة. اخترنا كل القطع بحيث تبدو المساحة فارغة، لكنها تتضمن كل احتياجات الحياة.",
+      "descriptionEn": "This living room was designed for a family who loves open, light-filled spaces. The cedar walls and natural wood tone give a warm feeling, and the simple furniture makes the space easy to settle into.\n\nNatural light comes in through a large window and changes the color of the walls throughout the day. In the evening, downlights and a simple lamp create a soft glow. Every piece was chosen so the space feels uncluttered, yet has everything needed for daily life."
+    },
+    {
+      "id": "d-verd",
+      "area": "٢٨ م²",
+      "slug": "chashtkhane-verd",
+      "year": "2025",
+      "cover": "/uploads/kitchen-02.jpg",
+      "title": "چێشتخانەی ڤێرد",
+      "client": "خێزانی ڕەشید",
+      "images": [
+        {
+          "id": "img-verd-1",
+          "url": "/uploads/kitchen-02.jpg",
+          "caption": "کابینەتە سەوزەکان",
+          "captionEn": "Green cabinets"
+        },
+        {
+          "id": "img-verd-2",
+          "url": "/uploads/kitchen-01.jpg",
+          "caption": "شوێنی کارکردن",
+          "captionEn": "Work area"
+        },
+        {
+          "id": "img-verd-3",
+          "url": "/uploads/kitchen-03.jpg",
+          "caption": "ڕووناکی و ڕەنگ",
+          "captionEn": "Light and color"
+        }
+      ],
+      "status": "published",
+      "summary": "چێشتخانەیەکی سەوز و ساکار کە بۆ هۆڵ کراوەیە — شوێنێک بۆ پێکەوە خواردن دروستکردن.",
+      "titleAr": "مطبخ فيرد",
+      "titleEn": "Verd Kitchen",
+      "clientEn": "Rashid family",
+      "featured": true,
+      "location": "هەولێر — وەزیرییە",
+      "services": [
+        "دیزاینی چێشتخانە",
+        "ڕووناکی",
+        "ماددەی سروشتی"
+      ],
+      "createdAt": "2025-09-20T09:00:00.000Z",
+      "summaryAr": "مطبخ أخضر وبسيط مفتوح على الصالة — مساحة لإعداد الطعام معًا.",
+      "summaryEn": "A green, simple kitchen open to the living room — a place to cook together.",
+      "updatedAt": "2025-09-20T09:00:00.000Z",
+      "categoryId": "cat-kitchen",
+      "locationAr": "أربيل — الوزيرية",
+      "locationEn": "Erbil — Waziriyah",
+      "servicesAr": [
+        "تصميم مطابخ",
+        "إضاءة",
+        "مواد طبيعية"
+      ],
+      "servicesEn": [
+        "Kitchen design",
+        "Lighting",
+        "Natural materials"
+      ],
+      "description": "ڕەنگی سەوزی مات لەم چێشتخانەیەدا هەڵبژاردەیەکی وردبوو: ئارامە، لەگەڵ دار و بەرد دەگونجێت و هەستی سروشتی دەبەخشێت. کابینەتەکان بە شێوەیەکی ساکار و بێ دەستگیرکەر دیزاین کراون، بەڵام هەموو شوێنێکی هەڵگرتن بە وردی هەژمار کراوە.\n\nدوورگەی ناوەڕاست شوێنی کۆبوونەوەی خێزانە و ڕووناکیی ژێر کابینەتەکان ڕووی کارکردن ڕووناک دەکەنەوە. ماددەی بەردی سروشتی بۆ سەر ڕوو هەڵبژێردرا تا بەردەوام بێت و بە تێپەڕبوونی کات جوانتر دەربکەوێت.",
+      "descriptionAr": "كان اختيار اللون الأخضر غير اللامع في هذا المطبخ خيارًا مدروسًا: هادئ، ويتناسب مع الخشب والحجر، ويمنح إحساسًا طبيعيًا. صُممت الخزائن بشكل بسيط وبدون مقابض، لكن كل مساحة تخزين حُسبت بدقة.\n\nجزيرة المطبخ هي مكان تجمع العائلة، وإضاءة أسفل الخزائن تُنير سطح العمل. اخترنا الحجر الطبيعي للسطح ليدوم ويصبح أجمل مع مرور الوقت.",
+      "descriptionEn": "The matte green in this kitchen was a careful choice: calm, it pairs with wood and stone and gives a natural feel. The cabinets were designed simply and handle-free, but every bit of storage was carefully planned.\n\nThe island is where the family gathers, and the under-cabinet lighting brightens the worktop. We chose natural stone for the surface so it lasts and grows more beautiful over time."
+    },
+    {
+      "id": "d-aram",
+      "area": "٢٤ م²",
+      "slug": "zhoori-aram",
+      "year": "2024",
+      "cover": "/uploads/bed-01.jpg",
+      "title": "ژووری نووستنی ئارام",
+      "client": "خێزانی کەریم",
+      "images": [
+        {
+          "id": "img-aram-1",
+          "url": "/uploads/bed-01.jpg",
+          "caption": "ڕەنگی گەرمی ژوور",
+          "captionEn": "Warm bedroom colors"
+        },
+        {
+          "id": "img-aram-2",
+          "url": "/uploads/bed-02.jpg",
+          "caption": "تێکستووری نەرم",
+          "captionEn": "Soft textures"
+        },
+        {
+          "id": "img-aram-3",
+          "url": "/uploads/bed-03.jpg",
+          "caption": "ڕووناکیی لاتەنیشت",
+          "captionEn": "Bedside lighting"
+        }
+      ],
+      "status": "published",
+      "summary": "ژوورێکی نووستن بە ڕەنگی گەرم و تێکستووری نەرم — دوور لە هەموو دەنگی دەرەوە.",
+      "titleAr": "غرفة نوم آرام",
+      "titleEn": "Aram Bedroom",
+      "clientEn": "Karim family",
+      "featured": true,
+      "location": "سلێمانی — سالم",
+      "services": [
+        "دیزاینی ژوور",
+        "ڕووناکی",
+        "پەردە"
+      ],
+      "createdAt": "2024-12-02T09:00:00.000Z",
+      "summaryAr": "غرفة نوم بألوان دافئة وملمس ناعم — بعيدة عن كل ضجيج الخارج.",
+      "summaryEn": "A bedroom with warm colors and soft textures — far from all outside noise.",
+      "updatedAt": "2024-12-02T09:00:00.000Z",
+      "categoryId": "cat-bedroom",
+      "locationAr": "السليمانية — سالم",
+      "locationEn": "Sulaymaniyah — Salem",
+      "servicesAr": [
+        "تصميم غرف",
+        "إضاءة",
+        "ستائر"
+      ],
+      "servicesEn": [
+        "Room design",
+        "Lighting",
+        "Curtains"
+      ],
+      "description": "ئامانجی ئەم دیزاینە دروستکردنی شوێنێکی ئارام بوو کە مرۆڤ هەر کاتێک بچێتە ناوی، هەستی پشوودان بکات. ڕەنگی کرێمی، خوری سروشتی و پەردەی قورس پێکەوە ئەم هەستەیان بەهێزتر کردووە.\n\nڕووناکییەکی گەرمی لامپا لە هەردوو لای سەر جێگاکە دانراوە بۆ ئەوەی خوێندنەوە ئاسان بێت و ڕووناکییەکی نەرمیش بڵاو بکاتەوە. هەموو کەلوپەلەکان بە شێوەیەکی ساکار هەڵبژێردراون تا ژوورەکە قەرەباڵغ دەرنەکەوێت.",
+      "descriptionAr": "كان هدف هذا التصميم خلق مساحة هادئة يشعر فيها الإنسان بالراحة كلما دخلها. اللون الكريمي والخيزران الطبيعي والستائر الثقيلة عززوا هذا الإحساس معًا.\n\nإضاءة دافئة من مصباح على جانبي السرير لتسهيل القراءة ونشر إضاءة ناعمة. اخترنا كل القطع ببساطة حتى لا تبدو الغرفة مزدحمة.",
+      "descriptionEn": "The goal of this design was to create a calm space where you feel rested the moment you walk in. Cream color, natural wool and heavy curtains strengthen this feeling together.\n\nA warm reading light was placed on both sides of the bed to make reading easy and spread a soft glow. All pieces were chosen simply so the room never feels crowded."
+    },
+    {
+      "id": "d-gro",
+      "area": "١٤٠ م²",
+      "slug": "ofisi-gro",
+      "year": "2025",
+      "cover": "/uploads/office-02.jpg",
+      "title": "ئۆفیسی گرۆ",
+      "client": "کۆمپانیای گرۆ",
+      "images": [
+        {
+          "id": "img-gro-1",
+          "url": "/uploads/office-02.jpg",
+          "caption": "هۆڵی سەرەکی",
+          "captionEn": "Main hall"
+        },
+        {
+          "id": "img-gro-2",
+          "url": "/uploads/office-01.jpg",
+          "caption": "شوێنی کۆبوونەوە",
+          "captionEn": "Meeting area"
+        },
+        {
+          "id": "img-gro-3",
+          "url": "/uploads/office-03.jpg",
+          "caption": "کۆنێری کارکردن",
+          "captionEn": "Work corner"
+        }
+      ],
+      "status": "published",
+      "summary": "ئۆفیسێکی کراوە بە شیشەی گەورە و دیزاینێکی ساکار کە کارکردن خۆشتر دەکات.",
+      "titleAr": "مكتب غرو",
+      "titleEn": "Gro Office",
+      "clientEn": "Gro Company",
+      "featured": false,
+      "location": "هەولێر — ١٠٠ مەتری",
+      "services": [
+        "دیزاینی ئۆفیس",
+        "شیشە",
+        "ڕووناکی"
+      ],
+      "createdAt": "2025-06-15T09:00:00.000Z",
+      "summaryAr": "مكتب مفتوح بزجاج كبير وتصميم بسيط يجعل العمل أمتع.",
+      "summaryEn": "An open-plan office with large windows and a simple design that makes work more enjoyable.",
+      "updatedAt": "2025-06-15T09:00:00.000Z",
+      "categoryId": "cat-office",
+      "locationAr": "أربيل — 100 متر",
+      "locationEn": "Erbil — 100 Meter Road",
+      "servicesAr": [
+        "تصميم مكاتب",
+        "زجاج",
+        "إضاءة"
+      ],
+      "servicesEn": [
+        "Office design",
+        "Glass",
+        "Lighting"
+      ],
+      "description": "ئەم ئۆفیسە بۆ تیمێکی کارکردنی مۆدێرن دیزاین کرا کە پێویستیان بە شوێنی کراوە و گەرمی هەیە. شیشەی گەورە ڕووناکیی سروشتی دەهێنێتە ناوەوە و دیوارە ڕەشەکان بە هەستیارەوە هەڵبژێردراون تا ئارامییەکی پیشەیی دروست بکەن.\n\nشوێنی کۆبوونەوە، کۆنێرێکی ئارام بۆ کارکردنی تاکەکەسی و هۆڵێکی کراوە بە شێوەیەک جیاکراونەتەوە کە دەنگ و هاتوچۆی ناوەوە کەم بکرێتەوە. ڕووەکەکان و ڕووناکیی گەرم تەواوکارییەکی سروشتییان بۆ شوێنەکە زیاد کردووە.",
+      "descriptionAr": "صُمم هذا المكتب لفريق عمل عصري يحتاج إلى مساحة مفتوحة ودافئة. الزجاج الكبير يدخل الضوء الطبيعي، والجدران السوداء اختيرت بعناية لخلق هدوء مهني.\n\nمنطقة الاجتماعات وركن هادئ للعمل الفردي وصالة مفتوحة فُصلت بطريقة تقلل الضجيج والحركة الداخلية. النباتات والإضاءة الدافئة أضافا لمسة طبيعية للمكان.",
+      "descriptionEn": "This office was designed for a modern working team that needs an open, warm space. Large glass brings in natural light, and the black walls were chosen carefully to create a professional calm.\n\nThe meeting area, a quiet corner for individual work and an open hall are separated in a way that reduces noise and movement inside. Plants and warm light added a natural touch to the space."
+    },
+    {
+      "id": "d-ewaran",
+      "area": "٣٢٠ م²",
+      "slug": "vilay-ewaran",
+      "year": "2024",
+      "cover": "/uploads/living-01.jpg",
+      "title": "ڤێلای ئێواران",
+      "client": "خێزانی سەعید",
+      "images": [
+        {
+          "id": "img-ewaran-1",
+          "url": "/uploads/living-01.jpg",
+          "caption": "دیمەنی شەوانە",
+          "captionEn": "Evening view"
+        },
+        {
+          "id": "img-ewaran-2",
+          "url": "/uploads/villa-01.jpg",
+          "caption": "حەوز و باخچە",
+          "captionEn": "Pool and garden"
+        },
+        {
+          "id": "img-ewaran-3",
+          "url": "/uploads/villa-02.jpg",
+          "caption": "ڕووی دەرەوە",
+          "captionEn": "Exterior facade"
+        },
+        {
+          "id": "img-ewaran-4",
+          "url": "/uploads/villa-03.jpg",
+          "caption": "تەراس و سەوزایی",
+          "captionEn": "Terrace and greenery"
+        },
+        {
+          "id": "img-ewaran-5",
+          "url": "/uploads/detail-03.jpg",
+          "caption": "وردەکاریی دەرەوە",
+          "captionEn": "Exterior details"
+        }
+      ],
+      "status": "published",
+      "summary": "ڤێلایەکی مۆدێرن بە حەوشەی سەوز و حەوزێکی ڕووناک — ئێواران دیمەنێکی تایبەت.",
+      "titleAr": "فيلا إيفاران",
+      "titleEn": "Ewaran Villa",
+      "clientEn": "Saeed family",
+      "featured": true,
+      "location": "دهۆک — مەلیکە",
+      "services": [
+        "دیزاینی دەرەوە",
+        "حەوز",
+        "ڕووناکی",
+        "دیزاینی ناوەوە"
+      ],
+      "createdAt": "2024-08-11T09:00:00.000Z",
+      "summaryAr": "فيلا عصرية بحديقة خضراء ومسبح لامع — مساء إيفاران منظر خاص.",
+      "summaryEn": "A modern villa with a green garden and an illuminated pool — a distinctive view at dusk.",
+      "updatedAt": "2024-08-11T09:00:00.000Z",
+      "categoryId": "cat-villa",
+      "locationAr": "دهوك — ملكة",
+      "locationEn": "Duhok — Melka",
+      "servicesAr": [
+        "تصميم خارجي",
+        "مسبح",
+        "إضاءة",
+        "تصميم داخلي"
+      ],
+      "servicesEn": [
+        "Exterior design",
+        "Pool",
+        "Lighting",
+        "Interior design"
+      ],
+      "description": "ڤێلای ئێواران لەسەر زەویەکی فراوان دروست کراوە و دیزاینەکەی بە شێوەیەکە کە ژیانی ناوەوە و دەرەوە پێکەوە گرێ بدات. ڕەنگی سپی، دار و شووشە لەگەڵ سەوزی حەوشەکە تێکەڵ بوون و شوێنێکی گەورە و بەتاڵیان دروست کردووە، بەڵام بە هەستی گەرمی.\n\nهەر ژوورێک دەرگایەکی بۆ حەوشەکە هەیە و حەوزەکە بە ڕووناکیی نەرم ڕووناک کراوەتەوە. ئەم پڕۆژەیە بۆ خێزانێک دیزاین کرا کە حەزیان لە کۆبوونەوەی هاوینە و ژیانی ئارام دەکرد.",
+      "descriptionAr": "فيلا إيفاران بُنيت على أرض واسعة، وتصميمها يربط الحياة الداخلية بالخارجية معًا. اختلط اللون الأبيض والخشب والزجاج مع خضرة الحديقة وصنعوا مساحة كبيرة ومفتوحة لكن بإحساس دافئ.\n\nلكل غرفة باب نحو الحديقة، والمسبح مُضاء بإضاءة ناعمة. صُمم هذا المشروع لعائلة تحب التجمعات الصيفية والحياة الهادئة.",
+      "descriptionEn": "Ewaran Villa was built on a wide plot, and its design connects indoor and outdoor living. White, wood and glass blend with the green of the garden, creating a large, airy space that still feels warm.\n\nEvery room has a door to the garden, and the pool is lit with soft light. This project was designed for a family that loves summer gatherings and a calm life."
+    },
+    {
+      "id": "d-sewz",
+      "area": "٢٠٠ م²",
+      "slug": "projey-sewz",
+      "year": "2025",
+      "cover": "/uploads/detail-01.jpg",
+      "title": "پڕۆژەی سەوز",
+      "client": "پڕۆژەی تایبەت",
+      "images": [
+        {
+          "id": "img-sewz-1",
+          "url": "/uploads/detail-01.jpg",
+          "caption": "تێکەڵەی دار و سپی",
+          "captionEn": "Wood and white finishes"
+        },
+        {
+          "id": "img-sewz-2",
+          "url": "/uploads/detail-02.jpg",
+          "caption": "پەیوەندیی ناوەوە",
+          "captionEn": "Connected interior spaces"
+        },
+        {
+          "id": "img-sewz-3",
+          "url": "/uploads/living-03.jpg",
+          "caption": "کونجی ئارام",
+          "captionEn": "Quiet corner"
+        }
+      ],
+      "status": "published",
+      "summary": "تێکەڵەیەک لە دار، ڕەشی ماتی و سەوزی سروشتی — دیزاینێک کە هەست دەکەیت لە ناو سروشتیت.",
+      "titleAr": "مشروع سوز",
+      "titleEn": "Sewz Project",
+      "clientEn": "Private project",
+      "featured": false,
+      "location": "هەولێر — دریم سیتی",
+      "services": [
+        "کۆنسێپت",
+        "دیزاینی ناوەخۆ",
+        "جێبەجێکردن"
+      ],
+      "createdAt": "2025-04-18T09:00:00.000Z",
+      "summaryAr": "مزيج من الخشب والأسود غير اللامع والأخضر الطبيعي — تصميم تشعر فيه وكأنك في الطبيعة.",
+      "summaryEn": "A mix of wood, matte black and natural green — a design that makes you feel like you're in nature.",
+      "updatedAt": "2025-04-18T09:00:00.000Z",
+      "categoryId": "cat-special",
+      "locationAr": "أربيل — دريم سيتي",
+      "locationEn": "Erbil — Dream City",
+      "servicesAr": [
+        "فكرة تصميم",
+        "تصميم داخلي",
+        "تنفيذ"
+      ],
+      "servicesEn": [
+        "Concept",
+        "Interior design",
+        "Execution"
+      ],
+      "description": "ئەم پڕۆژە تاقیکردنەوەیەک بوو لە تێکەڵکردنی ماددەی تاریک لەگەڵ ڕەنگی سەوزی سروشتی. دارە تۆخەکان و دیوارە ڕەشەکان بناغەیەکی بەهێز دروست دەکەن، لە کاتێکدا ڕووەک و ڕووناکیی نەرم شوێنەکە گەرم دەکەن.\n\nلە هەر کونجێکدا هەوڵدراوە شوێنێک بۆ پشوودان هەبێت: کورسییەکی ئارام، ڕووناکییەکی خوارەوە و دیمەنێک بۆ دەرەوە. ئەنجامەکە شوێنێکە کە هەم بۆ کارکردن و هەم بۆ ژیان گونجاوە.",
+      "descriptionAr": "كان هذا المشروع تجربة في مزج المواد الداكنة مع اللون الأخضر الطبيعي. الخشب الكثيف والجدران السوداء تصنعان قاعدة قوية، بينما النباتات والإضاءة الناعمة تدفئان المكان.\n\nفي كل ركن حاولنا أن يكون هناك مكان للراحة: كرسي مريح، إضاءة سفلية ومنظر نحو الخارج. النتيجة مساحة تناسب العمل والمعيشة معًا.",
+      "descriptionEn": "This project was an experiment in mixing dark materials with natural green. Solid wood and black walls create a strong base, while plants and soft light warm the space.\n\nIn every corner we tried to have a place to rest: a comfortable chair, soft lighting and a view outside. The result is a space that works both for working and for living."
+    }
+  ],
+  "messages": [
+    {
+      "id": "64222dee-3912-47fe-8070-9552fd7dee56",
+      "name": "mujahed khaleel ismael",
+      "phone": "0750000000",
+      "email": "mujahid.galaly1995@gmail.com",
+      "text": "https://www.tiktok.com/@arch.yusra?_r=1&_t=ZS-9BJVXjHca5xئه‌م داته‌یه‌ ی ویب سایتم به‌ته‌واوی له‌ ناو githup بۆ هه‌لبگره‌",
+      "createdAt": "2026-11-11T10:52:08.664204+00:00",
+      "read": false
+    }
+  ],
+  "meta": {}
+}

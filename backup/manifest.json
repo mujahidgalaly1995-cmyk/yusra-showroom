@@ -1,0 +1,229 @@
+{
+  "createdAt": "2026-11-11T11:49:17.326Z",
+  "source": "YUSRA KARAS showroom",
+  "repositoryVisibility": "private",
+  "contentUpdatedAt": "2026-11-11T11:22:24.623+00:00",
+  "designs": 6,
+  "categories": 6,
+  "messages": 1,
+  "storageObjects": 8,
+  "externalImages": 0,
+  "excluded": [
+    "Environment credential values",
+    "Administrator password hash",
+    "Local Qoder site descriptor",
+    "Dependencies and generated build/cache directories"
+  ],
+  "storageMetadata": [
+    {
+      "name": "851a5eb4-1800-4c60-8e0e-bc0a3f8771d5.jpg",
+      "version": "5c15f248-d2b0-4048-ab14-9036cf3633fb",
+      "id": "017ae8d6-5bba-4c1c-8e04-81122970ee56",
+      "updated_at": "2026-11-08T20:25:23.028Z",
+      "created_at": "2026-11-08T20:25:23.028Z",
+      "last_accessed_at": "2026-11-08T20:25:23.028Z",
+      "metadata": {
+        "eTag": "\"03addf8e877128432bcb55ed5550c09d\"",
+        "size": 546654,
+        "mimetype": "image/jpeg",
+        "cacheControl": "no-cache",
+        "lastModified": "2026-11-08T20:25:23.000Z",
+        "contentLength": 546654,
+        "httpStatusCode": 200
+      },
+      "archived_at": null,
+      "is_delete_marker": false,
+      "is_versioned": false
+    },
+    {
+      "name": "92776ad5-acb2-41c6-be80-9d73e9caac88.webp",
+      "version": "e827a9d1-3794-4d08-968a-c12c7a67ce6e",
+      "id": "83f0ad28-4240-4e5f-a985-7eba4be55200",
+      "updated_at": "2026-11-10T10:29:06.208Z",
+      "created_at": "2026-11-10T10:29:06.208Z",
+      "last_accessed_at": "2026-11-10T10:29:06.208Z",
+      "metadata": {
+        "eTag": "\"002b8d456d758c9443756f9b4d321817\"",
+        "size": 6712,
+        "mimetype": "image/webp",
+        "cacheControl": "no-cache",
+        "lastModified": "2026-11-10T10:29:07.000Z",
+        "contentLength": 6712,
+        "httpStatusCode": 200
+      },
+      "archived_at": null,
+      "is_delete_marker": false,
+      "is_versioned": false
+    },
+    {
+      "name": "942dd352-3fdf-4926-a95d-fd1dcd79c79f.jpg",
+      "version": "02a7ad98-38b7-4745-a8cc-8a6352df774f",
+      "id": "8001b371-0724-4ce7-809e-79bc68ba6331",
+      "updated_at": "2026-11-11T10:43:35.097Z",
+      "created_at": "2026-11-11T10:43:35.097Z",
+      "last_accessed_at": "2026-11-11T10:43:35.097Z",
+      "metadata": {
+        "eTag": "\"e6857b30184a307466f3733c70fdba37\"",
+        "size": 529606,
+        "mimetype": "image/jpeg",
+        "cacheControl": "no-cache",
+        "lastModified": "2026-11-11T10:43:36.000Z",
+        "contentLength": 529606,
+        "httpStatusCode": 200
+      },
+      "archived_at": null,
+      "is_delete_marker": false,
+      "is_versioned": false
+    },
+    {
+      "name": "9dfc3a61-d9c3-4907-b98e-ad125fb30da0.webp",
+      "version": "dfd3fdec-55c4-4d98-afbb-6c9ab9f37d8e",
+      "id": "de049f19-ed9d-4fa7-8422-33fdf7c7be53",
+      "updated_at": "2026-11-10T10:29:11.982Z",
+      "created_at": "2026-11-10T10:29:11.982Z",
+      "last_accessed_at": "2026-11-10T10:29:11.982Z",
+      "metadata": {
+        "eTag": "\"bb2ba388d6d3be1d55f41039782928a2\"",
+        "size": 9702,
+        "mimetype": "image/webp",
+        "cacheControl": "no-cache",
+        "lastModified": "2026-11-10T10:29:12.000Z",
+        "contentLength": 9702,
+        "httpStatusCode": 200
+      },
+      "archived_at": null,
+      "is_delete_marker": false,
+      "is_versioned": false
+    },
+    {
+      "name": "c7f90746-f26e-46b9-89da-151d48811406.jpg",
+      "version": "34c4387c-4d86-4f4d-bb50-1827c26d2ee1",
+      "id": "1118b624-0a84-47c7-81e2-33d85f1d0787",
+      "updated_at": "2026-11-11T10:45:30.040Z",
+      "created_at": "2026-11-11T10:45:30.040Z",
+      "last_accessed_at": "2026-11-11T10:45:30.040Z",
+      "metadata": {
+        "eTag": "\"b827dc5145a2bbdf0a157945080a3269\"",
+        "size": 760478,
+        "mimetype": "image/jpeg",
+        "cacheControl": "no-cache",
+        "lastModified": "2026-11-11T10:45:30.000Z",
+        "contentLength": 760478,
+        "httpStatusCode": 200
+      },
+      "archived_at": null,
+      "is_delete_marker": false,
+      "is_versioned": false
+    },
+    {
+      "name": "mg-showroom-logo-ink.png",
+      "version": "6f4ceb95-851e-4d61-a21c-046583114225",
+      "id": "affee0fe-dc82-4345-b693-ed33ccf0a2b7",
+      "updated_at": "2026-11-10T12:54:38.996Z",
+      "created_at": "2026-11-10T12:54:38.996Z",
+      "last_accessed_at": "2026-11-10T12:54:38.996Z",
+      "metadata": {
+        "eTag": "\"89cb0e6f792afdf76d7a590efe1af8e2\"",
+        "size": 37843,
+        "mimetype": "image/png",
+        "cacheControl": "public, max-age=31536000",
+        "lastModified": "2026-11-10T12:54:39.000Z",
+        "contentLength": 37843,
+        "httpStatusCode": 200
+      },
+      "archived_at": null,
+      "is_delete_marker": false,
+      "is_versioned": false
+    },
+    {
+      "name": "mg-showroom-logo.png",
+      "version": "fc319f8a-ff6e-4182-ab2d-fea53bb19fb3",
+      "id": "cd4607fb-fe51-4710-a7d0-b12c2d017fe6",
+      "updated_at": "2026-11-10T12:44:13.377Z",
+      "created_at": "2026-11-10T12:44:13.377Z",
+      "last_accessed_at": "2026-11-10T12:44:13.377Z",
+      "metadata": {
+        "eTag": "\"40945563841c580be9f5c72b7a99bae0\"",
+        "size": 40790,
+        "mimetype": "image/png",
+        "cacheControl": "public, max-age=31536000",
+        "lastModified": "2026-11-10T12:44:14.000Z",
+        "contentLength": 40790,
+        "httpStatusCode": 200
+      },
+      "archived_at": null,
+      "is_delete_marker": false,
+      "is_versioned": false
+    },
+    {
+      "name": "yusra-karas-logo.png",
+      "version": "e072c788-247e-4d52-b521-ca81367b69ed",
+      "id": "3055631a-18f8-46e0-b590-ee96107dce85",
+      "updated_at": "2026-11-10T12:17:24.047Z",
+      "created_at": "2026-11-10T12:17:24.047Z",
+      "last_accessed_at": "2026-11-10T12:17:24.047Z",
+      "metadata": {
+        "eTag": "\"fc1249360a58cfe2f3c0a92c67fc606f\"",
+        "size": 89129,
+        "mimetype": "image/png",
+        "cacheControl": "no-cache",
+        "lastModified": "2026-11-10T12:17:24.000Z",
+        "contentLength": 89129,
+        "httpStatusCode": 200
+      },
+      "archived_at": null,
+      "is_delete_marker": false,
+      "is_versioned": false
+    }
+  ],
+  "files": [
+    {
+      "url": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/uploads/942dd352-3fdf-4926-a95d-fd1dcd79c79f.jpg",
+      "path": "backup/storage/uploads/942dd352-3fdf-4926-a95d-fd1dcd79c79f.jpg",
+      "bytes": 529606,
+      "sha256": "5152e8c4e83ea0d0972923e74d6f94663d32e49fc78f80ee026e2e064bafa137"
+    },
+    {
+      "url": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/uploads/92776ad5-acb2-41c6-be80-9d73e9caac88.webp",
+      "path": "backup/storage/uploads/92776ad5-acb2-41c6-be80-9d73e9caac88.webp",
+      "bytes": 6712,
+      "sha256": "2bd3a2a3ac2b465da2d528fb8648b204e3715876fbb6c56f3fb1169818595b55"
+    },
+    {
+      "url": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/uploads/9dfc3a61-d9c3-4907-b98e-ad125fb30da0.webp",
+      "path": "backup/storage/uploads/9dfc3a61-d9c3-4907-b98e-ad125fb30da0.webp",
+      "bytes": 9702,
+      "sha256": "e11637350fb0402374f3bffaf2553046cefe74f8fd0fc96fccde360a73d616c4"
+    },
+    {
+      "url": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/uploads/mg-showroom-logo-ink.png",
+      "path": "backup/storage/uploads/mg-showroom-logo-ink.png",
+      "bytes": 37843,
+      "sha256": "afa567851880c5790260faac0a1547d0e7ad91e0629f0e1af6f5f44ca2bc94a7"
+    },
+    {
+      "url": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/uploads/mg-showroom-logo.png",
+      "path": "backup/storage/uploads/mg-showroom-logo.png",
+      "bytes": 40790,
+      "sha256": "daa875033f3efc1dfb189380be6dc975c92fa84140706dfa65f79d025f5b7399"
+    },
+    {
+      "url": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/uploads/c7f90746-f26e-46b9-89da-151d48811406.jpg",
+      "path": "backup/storage/uploads/c7f90746-f26e-46b9-89da-151d48811406.jpg",
+      "bytes": 760478,
+      "sha256": "2ca266094440953a865d26812351119664f79d5c1058969adcbed6fbbb626705"
+    },
+    {
+      "url": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/uploads/851a5eb4-1800-4c60-8e0e-bc0a3f8771d5.jpg",
+      "path": "backup/storage/uploads/851a5eb4-1800-4c60-8e0e-bc0a3f8771d5.jpg",
+      "bytes": 546654,
+      "sha256": "baa73df5ae9baf862c3d1c9424de874cd6a5e00cd77bdeb8b8281938378a3b0c"
+    },
+    {
+      "url": "https://nuixzacokcmqelcqiaqa.supabase.co/storage/v1/object/uploads/yusra-karas-logo.png",
+      "path": "backup/storage/uploads/yusra-karas-logo.png",
+      "bytes": 89129,
+      "sha256": "f4019f9876ad54e7ab820511a0bfc249487643cbe55271daf867a1a67fac1a8b"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+deploy/
+.env
+.env.*
+!.env.example
+*.qoder.site
+*.log
+*.tmp
+*.bak
+*.tsbuildinfo
+.DS_Store
