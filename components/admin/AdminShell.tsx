@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { usePathname, useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowUpLeft,
   Close,
@@ -15,6 +15,7 @@ import {
   Pencil,
   Settings,
 } from "@/components/site/Icons";
+import { showSaveToast } from "./ToastHost";
 
 type Counts = {
   designs: number;
@@ -46,12 +47,90 @@ export default function AdminShell({
   counts: Counts;
 }) {
   const pathname = usePathname();
+  const router = useRouter();
   const [open, setOpen] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [liveCounts, setLiveCounts] = useState(counts);
+  const pathnameRef = useRef(pathname);
 
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    pathnameRef.current = pathname;
+  }, [pathname]);
+
+  useEffect(() => {
+    setLiveCounts(counts);
+  }, [counts]);
+
+  useEffect(() => {
+    let stopped = false;
+    let timer = 0;
+    let controller: AbortController | undefined;
+    let lastId: string | null | undefined;
+    let lastUnread = 0;
+
+    const poll = async () => {
+      if (stopped || document.hidden) return;
+      controller?.abort();
+      controller = new AbortController();
+      try {
+        const response = await fetch("/api/admin/messages/notifications", {
+          cache: "no-store",
+          signal: controller.signal,
+        });
+        if (!response.ok || stopped) return;
+        const data = (await response.json()) as {
+          total: number;
+          unread: number;
+          latest: { id: string; name: string } | null;
+        };
+        setLiveCounts((current) => ({
+          ...current,
+          messages: data.total,
+          unread: data.unread,
+        }));
+        if (lastId === undefined) {
+          lastId = data.latest?.id ?? null;
+          lastUnread = data.unread;
+          return;
+        }
+        if (data.latest && data.latest.id !== lastId) {
+          const added = data.unread - lastUnread;
+          lastId = data.latest.id;
+          lastUnread = data.unread;
+          if (added > 0) {
+            showSaveToast(
+              added > 1
+                ? `${added} نامەی نوێ هاتووە.`
+                : `نامەیەکی نوێ لە ${data.latest.name}.`,
+            );
+          }
+          if (pathnameRef.current === "/admin/messages") router.refresh();
+          return;
+        }
+        lastId = data.latest?.id ?? null;
+        lastUnread = data.unread;
+      } catch {
+        // A slow or interrupted poll must not affect the dashboard.
+      }
+    };
+
+    void poll();
+    timer = window.setInterval(() => void poll(), 20000);
+    const onVisible = () => {
+      if (!document.hidden) void poll();
+    };
+    document.addEventListener("visibilitychange", onVisible);
+    return () => {
+      stopped = true;
+      controller?.abort();
+      window.clearInterval(timer);
+      document.removeEventListener("visibilitychange", onVisible);
+    };
+  }, [router]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -97,7 +176,9 @@ export default function AdminShell({
           const Icon = item.icon;
           const active = isActive(item.href, item.exact);
           const count =
-            item.count && counts[item.count] > 0 ? counts[item.count] : null;
+            item.count && liveCounts[item.count] > 0
+              ? liveCounts[item.count]
+              : null;
           return (
             <Link
               key={item.href}

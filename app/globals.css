@@ -4586,3 +4586,93 @@ ol {
   opacity: 0;
   pointer-events: none;
 }
+
+.logo-editor {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.logo-editor__stage {
+  width: 260px;
+  height: 260px;
+  flex: 0 0 auto;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  touch-action: none;
+  background-color: #fff;
+  background-image: linear-gradient(45deg, #eef1ed 25%, transparent 25%),
+    linear-gradient(-45deg, #eef1ed 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #eef1ed 75%),
+    linear-gradient(-45deg, transparent 75%, #eef1ed 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+
+.logo-editor__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.logo-editor__canvas:active {
+  cursor: grabbing;
+}
+
+.logo-editor__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  flex: 1 1 240px;
+}
+
+.logo-editor__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 12.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.logo-editor__zoom {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.logo-editor__zoom input {
+  flex: 1 1 auto;
+  min-width: 0;
+  accent-color: var(--green-bright);
+  direction: ltr;
+}
+
+.logo-editor__presets,
+.logo-editor__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.logo-editor__controls .field-hint {
+  margin: 0;
+}
+
+@media (max-width: 560px) {
+  .logo-editor__stage {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+}
+
