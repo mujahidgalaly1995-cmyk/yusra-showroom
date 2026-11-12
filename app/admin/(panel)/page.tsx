@@ -18,7 +18,7 @@ export const metadata = { title: "پێشکەوتن" };
 
 export default async function AdminDashboard() {
   const store = await readStore();
-  const messages = await getAllMessages();
+  const messages = await getAllMessages(store.messages);
   const published = store.designs.filter((design) => design.status === "published");
   const unread = messages.filter((message) => !message.read);
   const recent = [...store.designs]

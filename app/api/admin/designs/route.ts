@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { translateDesign } from "@/lib/auto-translate";
+import { queueDesignTranslation } from "@/lib/background-translation";
 import { requireApiAdmin } from "@/lib/auth";
 import { newId, nowIso, readStore, updateStore } from "@/lib/store";
 import type { Design } from "@/lib/types";
@@ -44,10 +44,10 @@ export async function POST(request: Request) {
       createdAt: now,
       updatedAt: now,
     };
-    await translateDesign(design);
     await updateStore<void>((store) => {
       store.designs.unshift(design);
     });
+    queueDesignTranslation(design);
     return NextResponse.json({ design }, { status: 201 });
   } catch (error) {
     console.error("create design failed", error);

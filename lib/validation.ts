@@ -338,8 +338,9 @@ export function parseSettings(
           const label = str(record.label, 80);
           if (!value || !label) return null;
           const stat: Stat = { value, label };
-          const labelAr = str(record.labelAr, 80);
-          const labelEn = str(record.labelEn, 80);
+          const existing = current.stats.find((item) => item.value === value && item.label === label);
+          const labelAr = str(record.labelAr, 80) || existing?.labelAr || "";
+          const labelEn = str(record.labelEn, 80) || existing?.labelEn || "";
           if (labelAr) stat.labelAr = labelAr;
           if (labelEn) stat.labelEn = labelEn;
           return stat;
@@ -356,20 +357,22 @@ export function parseSettings(
           const name = str(record.name, 80);
           const address = str(record.address, 300);
           if (!name) return null;
+          const id = str(record.id, 80) || crypto.randomUUID();
           const branch: Branch = {
-            id: str(record.id, 80) || crypto.randomUUID(),
+            id,
             name,
             address,
             phone: str(record.phone, 40),
             hours: str(record.hours, 120),
             mapUrl: str(record.mapUrl, 600),
           };
-          const nameAr = str(record.nameAr, 80);
-          const nameEn = str(record.nameEn, 80);
-          const addressAr = str(record.addressAr, 300);
-          const addressEn = str(record.addressEn, 300);
-          const hoursAr = str(record.hoursAr, 120);
-          const hoursEn = str(record.hoursEn, 120);
+          const existing = current.branches.find((item) => item.id === id);
+          const nameAr = str(record.nameAr, 80) || existing?.nameAr || "";
+          const nameEn = str(record.nameEn, 80) || existing?.nameEn || "";
+          const addressAr = str(record.addressAr, 300) || existing?.addressAr || "";
+          const addressEn = str(record.addressEn, 300) || existing?.addressEn || "";
+          const hoursAr = str(record.hoursAr, 120) || existing?.hoursAr || "";
+          const hoursEn = str(record.hoursEn, 120) || existing?.hoursEn || "";
           if (nameAr) branch.nameAr = nameAr;
           if (nameEn) branch.nameEn = nameEn;
           if (addressAr) branch.addressAr = addressAr;

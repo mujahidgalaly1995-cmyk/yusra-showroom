@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { translateCategoryName } from "@/lib/auto-translate";
+import { queueCategoryTranslation } from "@/lib/background-translation";
 import { requireApiAdmin } from "@/lib/auth";
 import { updateStore } from "@/lib/store";
 import type { Category } from "@/lib/types";
@@ -39,23 +39,7 @@ export async function PATCH(request: Request, { params }: Params) {
   });
 
   if (!result.error && result.category) {
-    const nextName =
-      typeof body.name === "string" && body.name.trim().length >= 2
-        ? result.category.name
-        : undefined;
-    await translateCategoryName(
-      result.category,
-      nextName,
-      result.previousName,
-    );
-    if (result.category.nameAr || result.category.nameEn) {
-      await updateStore<void>((store) => {
-        const index = store.categories.findIndex(
-          (item) => item.id === result.category!.id,
-        );
-        if (index !== -1) store.categories[index] = result.category!;
-      });
-    }
+    queueCategoryTranslation(result.category, result.previousName);
   }
 
   if (result.error || !result.category) {

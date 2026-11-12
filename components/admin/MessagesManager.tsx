@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import {
   Check,
@@ -22,7 +22,7 @@ export default function MessagesManager({ initialMessages }: Props) {
   const [filter, setFilter] = useState<"all" | "unread">("all");
   const [confirmId, setConfirmId] = useState<string | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
-  const [refreshing, setRefreshing] = useState(false);
+  const [refreshing, startRefresh] = useTransition();
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -30,9 +30,7 @@ export default function MessagesManager({ initialMessages }: Props) {
   }, [initialMessages]);
 
   const refresh = () => {
-    setRefreshing(true);
-    router.refresh();
-    window.setTimeout(() => setRefreshing(false), 900);
+    startRefresh(() => router.refresh());
   };
 
   const visible = useMemo(

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
-import { translateCategoryName } from "@/lib/auto-translate";
+import { queueCategoryTranslation } from "@/lib/background-translation";
 import { requireApiAdmin } from "@/lib/auth";
-import { newId, updateStore } from "@/lib/store";
+import { newId, readStore, updateStore } from "@/lib/store";
 import type { Category } from "@/lib/types";
 
 export const runtime = "nodejs";
@@ -9,8 +9,8 @@ export const runtime = "nodejs";
 export async function GET() {
   const denied = await requireApiAdmin();
   if (denied) return denied;
-  const result = await updateStore((store) => store.categories);
-  return NextResponse.json({ categories: result });
+  const store = await readStore();
+  return NextResponse.json({ categories: store.categories });
 }
 
 export async function POST(request: Request) {
@@ -56,15 +56,7 @@ export async function POST(request: Request) {
   );
 
   if (!result.error && result.category) {
-    await translateCategoryName(result.category);
-    if (result.category.nameAr || result.category.nameEn) {
-      await updateStore<void>((store) => {
-        const index = store.categories.findIndex(
-          (item) => item.id === result.category!.id,
-        );
-        if (index !== -1) store.categories[index] = result.category!;
-      });
-    }
+    queueCategoryTranslation(result.category);
   }
 
   if (result.error || !result.category) {

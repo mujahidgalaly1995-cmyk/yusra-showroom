@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "node scripts/start-dashboard.mjs",
     "lint": "next lint",
     "build:static": "node scripts/build-static.mjs",
     "seed:supabase": "node scripts/seed-supabase.mjs"

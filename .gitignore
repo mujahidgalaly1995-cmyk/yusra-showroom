@@ -11,3 +11,4 @@ deploy/
 *.bak
 *.tsbuildinfo
 .DS_Store
+.next-production/

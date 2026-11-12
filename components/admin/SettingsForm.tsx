@@ -43,7 +43,16 @@ export default function SettingsForm({ initial }: { initial: SiteSettings }) {
       const response = await fetch("/api/admin/settings", {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
+        body: JSON.stringify({
+          ...values,
+          content: undefined,
+          translations: undefined,
+          stats: values.stats.map(({ value, label }) => ({ value, label })),
+          branches: values.branches.map((branch) => ({
+            ...branch, nameAr: undefined, nameEn: undefined,
+            addressAr: undefined, addressEn: undefined, hoursAr: undefined, hoursEn: undefined,
+          })),
+        }),
       });
       const data = (await response.json()) as { error?: string };
       if (!response.ok) {

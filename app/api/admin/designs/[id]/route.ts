@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { translateDesign } from "@/lib/auto-translate";
+import { queueDesignTranslation } from "@/lib/background-translation";
 import { requireApiAdmin } from "@/lib/auth";
 import { cleanupUploads, nowIso, readStore, updateStore } from "@/lib/store";
 import type { Design } from "@/lib/types";
@@ -42,11 +42,11 @@ export async function PATCH(request: Request, { params }: Params) {
       ...parsed.value,
       updatedAt: nowIso(),
     };
-    await translateDesign(updated, currentStore.designs[index]);
     await updateStore<void>((store) => {
       const storeIndex = store.designs.findIndex((design) => design.id === id);
       if (storeIndex !== -1) store.designs[storeIndex] = updated;
     });
+    queueDesignTranslation(updated, currentStore.designs[index]);
 
     await cleanupUploads(await readStore());
     return NextResponse.json({ design: updated });

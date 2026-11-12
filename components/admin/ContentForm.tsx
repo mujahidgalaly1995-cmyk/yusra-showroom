@@ -236,7 +236,7 @@ export default function ContentForm({ settings }: { settings: SiteSettings }) {
       const response = await fetch("/api/admin/settings", {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...settings, content }),
+        body: JSON.stringify({ content: { ...content, translations: undefined } }),
       });
       const data = (await response.json()) as { error?: string };
       if (!response.ok) {

@@ -39,6 +39,7 @@ export async function pushSiteContent(store: Store): Promise<boolean> {
         updated_at: new Date().toISOString(),
       }),
       cache: "no-store",
+      signal: AbortSignal.timeout(10000),
     });
     if (!response.ok) {
       console.error("supabase content sync failed", response.status);
@@ -68,6 +69,7 @@ export async function uploadImageToSupabase(
         }),
         body: new Uint8Array(buffer),
         cache: "no-store",
+        signal: AbortSignal.timeout(30000),
       },
     );
     if (!response.ok) {
@@ -108,7 +110,7 @@ export async function fetchRemoteMessages(): Promise<Message[]> {
   try {
     const response = await fetch(
       `${url}/rest/v1/messages?select=*&order=created_at.desc&limit=500`,
-      { headers: adminHeaders(), cache: "no-store" },
+      { headers: adminHeaders(), cache: "no-store", signal: AbortSignal.timeout(4000) },
     );
     if (!response.ok) return [];
     const rows = (await response.json()) as MessageRow[];
@@ -134,6 +136,7 @@ export async function updateRemoteMessage(
         }),
         body: JSON.stringify({ is_read: read }),
         cache: "no-store",
+        signal: AbortSignal.timeout(8000),
       },
     );
     return response.ok;
@@ -147,7 +150,7 @@ export async function deleteRemoteMessage(id: string): Promise<boolean> {
   try {
     const response = await fetch(
       `${url}/rest/v1/messages?id=eq.${encodeURIComponent(id)}`,
-      { method: "DELETE", headers: adminHeaders(), cache: "no-store" },
+      { method: "DELETE", headers: adminHeaders(), cache: "no-store", signal: AbortSignal.timeout(8000) },
     );
     return response.ok;
   } catch {

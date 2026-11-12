@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
+import { after } from "next/server";
 import type { Store } from "./types";
 import { pushSiteContent } from "./supabase-admin";
 
@@ -8,7 +9,38 @@ const DATA_DIR = path.join(process.cwd(), "data");
 const STORE_PATH = path.join(DATA_DIR, "store.json");
 export const UPLOAD_DIR = path.join(process.cwd(), "public", "uploads");
 
-let chain: Promise<unknown> = Promise.resolve();
+type StoreQueue = { writes: Promise<unknown>; sync: Promise<unknown>; synced?: string };
+const shared = globalThis as typeof globalThis & { showroomStoreQueue?: StoreQueue };
+const queue = shared.showroomStoreQueue ??= {
+  writes: Promise.resolve(),
+  sync: Promise.resolve(),
+};
+
+function publicContent(store: Store): string {
+  return JSON.stringify({
+    settings: store.settings,
+    categories: store.categories,
+    designs: store.designs.filter((design) => design.status === "published"),
+  });
+}
+
+function scheduleSync() {
+  const schedule = () => {
+    const run = async () => {
+      const latest = await readStore();
+      const content = publicContent(latest);
+      if (content !== queue.synced && await pushSiteContent(latest)) queue.synced = content;
+    };
+    const next = queue.sync.then(run, run);
+    queue.sync = next.catch(() => undefined);
+    return next;
+  };
+  try {
+    after(schedule);
+  } catch {
+    void schedule();
+  }
+}
 
 export async function readStore(): Promise<Store> {
   const raw = await fs.readFile(STORE_PATH, "utf8");
@@ -27,13 +59,17 @@ export function updateStore<T>(
 ): Promise<T> {
   const run = async () => {
     const store = await readStore();
+    const before = JSON.stringify(store);
+    const publicBefore = publicContent(store);
     const result = await mutator(store);
-    await writeStore(store);
-    await pushSiteContent(store);
+    if (JSON.stringify(store) !== before) {
+      await writeStore(store);
+      if (publicContent(store) !== publicBefore) scheduleSync();
+    }
     return result;
   };
-  const next = chain.then(run, run);
-  chain = next.catch(() => undefined);
+  const next = queue.writes.then(run, run);
+  queue.writes = next.catch(() => undefined);
   return next;
 }
 

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { translateSettings } from "@/lib/auto-translate";
+import { queueSettingsTranslation } from "@/lib/background-translation";
 import { requireApiAdmin } from "@/lib/auth";
 import { cleanupUploads, readStore, updateStore } from "@/lib/store";
 import type { SiteSettings } from "@/lib/types";
@@ -24,33 +24,28 @@ export async function PATCH(request: Request) {
   } catch {
     return NextResponse.json({ error: "داتای نادروست." }, { status: 400 });
   }
-
-  const currentStore = await readStore();
-  const parsed = parseSettings(body, currentStore.settings);
-  if (parsed.error || !parsed.value) {
-    return NextResponse.json(
-      { error: parsed.error || "داتای نادروست." },
-      { status: 400 },
-    );
+  if (!body || typeof body !== "object" || Array.isArray(body)) {
+    return NextResponse.json({ error: "داتای نادروست." }, { status: 400 });
   }
 
-  const nextSettings = parsed.value;
-  await translateSettings(nextSettings, currentStore.settings);
+  const result = await updateStore<{
+    settings?: SiteSettings; previous?: SiteSettings; error?: string;
+  }>((store) => {
+    const parsed = parseSettings({ ...store.settings, ...body }, store.settings);
+    if (parsed.error || !parsed.value) return { error: parsed.error || "داتای نادروست." };
+    const previous = store.settings;
+    store.settings = parsed.value;
+    return { settings: parsed.value, previous };
+  });
 
-  const result = await updateStore<{ settings?: SiteSettings; error?: string }>(
-    (store) => {
-      store.settings = nextSettings;
-      return { settings: nextSettings };
-    },
-  );
-
-  if (result.error || !result.settings) {
+  if (result.error || !result.settings || !result.previous) {
     return NextResponse.json(
       { error: result.error || "پاشەکەوتکردن سەرکەوتوو نەبوو." },
       { status: 400 },
     );
   }
 
+  queueSettingsTranslation(result.settings, result.previous);
   await cleanupUploads(await readStore());
   return NextResponse.json({ settings: result.settings });
 }
