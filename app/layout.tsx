@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   description:
     "MG شۆڕوم — دیزاینی ناوەوەی مۆدێرن بۆ ماڵ، ئۆفیس و ڤێلا. پۆرتفۆلیۆی دیزاینەکان، وێنەی کوالیتی بەرز و زانیاری لقەکان.",
   applicationName: "YUSRA SHOWROOM",
+  manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     title: "YUSRA SHOWROOM",
