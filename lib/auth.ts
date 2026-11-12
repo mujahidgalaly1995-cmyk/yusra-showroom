@@ -73,7 +73,10 @@ export function sessionCookieOptions() {
   return {
     httpOnly: true,
     sameSite: "lax" as const,
-    secure: process.env.NODE_ENV === "production",
+    // The local launcher binds loopback HTTP and opts out explicitly.
+    secure:
+      process.env.NODE_ENV === "production" &&
+      process.env.MG_DASHBOARD_LOCAL !== "1",
     path: "/",
     maxAge: MAX_AGE_SECONDS,
   };

@@ -76,10 +76,10 @@ function assertPortFree() {
   });
 }
 
-function runNext(args) {
+function runNext(args, extraEnv) {
   const child = spawn(process.execPath, [require.resolve("next/dist/bin/next"), ...args], {
     cwd: root,
-    env: { ...process.env, NODE_ENV: "production" },
+    env: { ...process.env, ...extraEnv, NODE_ENV: "production" },
     stdio: "inherit",
   });
   activeChild = child;
@@ -152,7 +152,9 @@ async function main() {
   }
 
   await assertPortFree();
-  const server = runNext(["start", "--hostname", host, "--port", String(port)]);
+  const server = runNext(["start", "--hostname", host, "--port", String(port)], {
+    MG_DASHBOARD_LOCAL: "1",
+  });
   const readiness = new AbortController();
   try {
     await Promise.race([
